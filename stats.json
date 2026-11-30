@@ -14,15 +14,15 @@
     "source": "youtube-page"
   },
   "youtube_views": {
-    "value": 1339563,
-    "updated_at": "2026-11-29T06:03:52.801Z",
+    "value": 1339578,
+    "updated_at": "2026-11-30T00:06:05.197Z",
     "fail_streak": 0,
     "last_error": null,
     "source": "youtube-page"
   },
   "bilibili_followers": {
-    "value": 13895,
-    "updated_at": "2026-11-28T06:03:42.864Z",
+    "value": 13894,
+    "updated_at": "2026-11-30T00:06:05.197Z",
     "fail_streak": 0,
     "last_error": null,
     "source": "bilibili"
