@@ -21,8 +21,8 @@
     "source": "youtube-page"
   },
   "bilibili_followers": {
-    "value": 13895,
-    "updated_at": "2026-12-01T06:04:53.764Z",
+    "value": 13892,
+    "updated_at": "2026-12-01T12:04:43.025Z",
     "fail_streak": 0,
     "last_error": null,
     "source": "bilibili"
