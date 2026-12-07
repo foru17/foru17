@@ -1,7 +1,7 @@
 {
   "x_followers": {
-    "value": 65190,
-    "updated_at": "2026-12-07T00:05:39.253Z",
+    "value": 65195,
+    "updated_at": "2026-12-07T06:05:21.422Z",
     "fail_streak": 0,
     "last_error": null,
     "source": "fxtwitter"
@@ -21,8 +21,8 @@
     "source": "youtube-page"
   },
   "bilibili_followers": {
-    "value": 13888,
-    "updated_at": "2026-12-06T06:03:32.303Z",
+    "value": 13887,
+    "updated_at": "2026-12-07T06:05:21.422Z",
     "fail_streak": 0,
     "last_error": null,
     "source": "bilibili"
