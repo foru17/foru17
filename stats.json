@@ -1,10 +1,10 @@
 {
   "x_followers": {
-    "value": 65182,
-    "updated_at": "2026-12-07T12:03:19.789Z",
+    "value": 65185,
+    "updated_at": "2026-12-07T18:03:11.399Z",
     "fail_streak": 0,
     "last_error": null,
-    "source": "fxtwitter"
+    "source": "vxtwitter"
   },
   "youtube_subscribers": {
     "value": 21800,
