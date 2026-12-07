@@ -1,7 +1,7 @@
 {
   "x_followers": {
-    "value": 65195,
-    "updated_at": "2026-12-07T06:05:21.422Z",
+    "value": 65182,
+    "updated_at": "2026-12-07T12:03:19.789Z",
     "fail_streak": 0,
     "last_error": null,
     "source": "fxtwitter"
@@ -14,15 +14,15 @@
     "source": "youtube-page"
   },
   "youtube_views": {
-    "value": 1340102,
-    "updated_at": "2026-12-06T18:02:20.325Z",
+    "value": 1340133,
+    "updated_at": "2026-12-07T12:03:19.789Z",
     "fail_streak": 0,
     "last_error": null,
     "source": "youtube-page"
   },
   "bilibili_followers": {
-    "value": 13887,
-    "updated_at": "2026-12-07T06:05:21.422Z",
+    "value": 13888,
+    "updated_at": "2026-12-07T12:03:19.789Z",
     "fail_streak": 0,
     "last_error": null,
     "source": "bilibili"
