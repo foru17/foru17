@@ -4,7 +4,7 @@
     "updated_at": "2026-12-24T06:03:13.984Z",
     "fail_streak": 0,
     "last_error": null,
-    "source": "fxtwitter"
+    "source": "vxtwitter"
   },
   "youtube_subscribers": {
     "value": 21800,
@@ -14,8 +14,8 @@
     "source": "youtube-page"
   },
   "youtube_views": {
-    "value": 1341040,
-    "updated_at": "2026-12-23T18:02:43.508Z",
+    "value": 1341070,
+    "updated_at": "2026-12-24T12:03:00.404Z",
     "fail_streak": 0,
     "last_error": null,
     "source": "youtube-page"
