@@ -1,10 +1,10 @@
 {
   "x_followers": {
-    "value": 65257,
-    "updated_at": "2026-12-31T18:02:29.290Z",
-    "fail_streak": 1,
-    "last_error": "primary: HTTP 404; fallback: HTTP 500",
-    "source": "vxtwitter"
+    "value": 65265,
+    "updated_at": "2027-01-01T12:02:57.054Z",
+    "fail_streak": 0,
+    "last_error": null,
+    "source": "fxtwitter"
   },
   "youtube_subscribers": {
     "value": 21800,
